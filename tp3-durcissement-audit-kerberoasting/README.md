@@ -194,7 +194,7 @@ La corbeille ne remplace pas la **sauvegarde de l'état du système** du TP2 : e
 | INC-09 | `klist` n'affiche aucun ticket | Résolue |
 | INC-10 | Captures prises dans la mauvaise session | Résolue |
 | INC-11 | Le retrait de Protected Users n'a pas abouti du premier coup | Résolue |
-| INC-12 | OU `Domain Controllers` non protégée contre la suppression | **À corriger** |
+| INC-12 | OU `Domain Controllers` non protégée contre la suppression | Résolue |
 | INC-13 | OU `ENTREPRISE` absente pour la partie 5 | Contournée |
 | INC-14 | Vérification lancée avant la restauration | Résolue |
 
