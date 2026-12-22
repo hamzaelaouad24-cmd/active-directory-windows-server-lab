@@ -1,4 +1,4 @@
-# TP2 : Serveur de fichiers, droits AGDLP, LAPS et sauvegarde
+# ETAPE 2 : Serveur de fichiers, droits AGDLP, LAPS et sauvegarde
 
 ![Étape](https://img.shields.io/badge/%C3%89tape-2%20Administrer-2ec4b6)
 ![Server Core](https://img.shields.io/badge/Windows%20Server-Server%20Core-0078D4?logo=windows&logoColor=white)
