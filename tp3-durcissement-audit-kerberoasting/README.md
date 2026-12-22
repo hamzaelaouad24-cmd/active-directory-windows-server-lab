@@ -1,4 +1,4 @@
-# TP3 : Durcissement, audit, Protected Users et Kerberoasting
+# ETAPE 3: Durcissement, audit, Protected Users et Kerberoasting
 
 ![Étape](https://img.shields.io/badge/%C3%89tape-3%20S%C3%A9curiser-ffb703)
 ![Audit](https://img.shields.io/badge/Audit-%C3%A9v%C3%A9nements%20Windows-1f5fa8)
