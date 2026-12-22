@@ -1,0 +1,12 @@
+# Ne jamais versionner de secrets, de populations ou d'images de VM
+*.csv
+*.vmdk
+*.vmx
+*.vmsd
+*.vmem
+*.ova
+*.vhdx
+*.iso
+*password*
+*secret*
+*.log
