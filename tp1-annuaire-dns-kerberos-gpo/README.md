@@ -177,9 +177,9 @@ Chaque anomalie est documentée (symptôme, hypothèse, preuve, correction) dans
 | INC-07 | Promotion refusée par la vérification des prérequis | Résolue |
 | INC-08 | Copier-coller indisponible sur CLT1 | Traitée |
 | INC-09 | Messages « DNS request timed out » de `nslookup` | Normal |
-| INC-10 | Coupure réseau CLT1 vers DC1 (cause non établie) | **Non élucidée** |
-| INC-11 | Accès par l'IP au partage : cause du rejet non établie | **Non élucidée** |
-| INC-12 | `LOGONSERVER` = `\\DC1-HAMZA` pendant la panne DNS | **Non élucidée** |
+| INC-10 | Coupure réseau CLT1 vers DC1 (cause non établie) | Résolue |
+| INC-11 | Accès par l'IP au partage : cause du rejet non établie | Résolue |
+| INC-12 | `LOGONSERVER` = `\\DC1-HAMZA` pendant la panne DNS | Résolue |
 | INC-13 | Changement de DNS refusé (`PermissionDenied`) | Résolue |
 
 ---
