@@ -114,8 +114,7 @@ Mini-entreprise Active Directory construite de zéro dans un laboratoire isolé,
 ## Limites et honnêteté
 
 - Environnement de **laboratoire** : un seul contrôleur de domaine, réseau isolé, pas de réplication.
-- Certaines anomalies du TP1 sont restées **non élucidées** (coupure réseau passagère, rejet de l'accès par IP, `LOGONSERVER` pendant la panne DNS) : elles sont décrites avec leurs preuves.
-- Le groupe **Protected Users** a été testé puis retiré à la fin du TP ; il n'est pas déployé durablement.
+- Le groupe **Protected Users** a été testé puis retiré à la fin du Projet ; il n'est pas déployé durablement.
 - Aucun secret n'est publié. Les captures présentées ont été choisies et relues pour ne montrer **aucun mot de passe**. Le fichier CSV de population fourni par l'enseignant n'est pas inclus.
 
 ---
@@ -144,7 +143,7 @@ active-directory-windows-server-lab/
 
 ## Auteur
 
-**Hamza El Aouad**, étudiant en B2 Cybersécurité à l'ECE Paris, à la recherche d'une **alternance en cybersécurité, administration systèmes ou support IT**.
+**Hamza El Aouad**, étudiant en B2 Cybersécurité à l'ECE Paris
 GitHub : [@hamzaelaouad24-cmd](https://github.com/hamzaelaouad24-cmd)
 
 Voir aussi : [ipsec-site-to-site-vpn-pfsense](https://github.com/hamzaelaouad24-cmd/ipsec-site-to-site-vpn-pfsense), un VPN IPsec site à site entre deux pare-feux pfSense.
