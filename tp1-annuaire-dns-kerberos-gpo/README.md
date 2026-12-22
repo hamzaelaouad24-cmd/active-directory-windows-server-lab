@@ -1,4 +1,4 @@
-# TP1 : Annuaire, DNS, Kerberos et GPO
+# ETAPE 1 : Annuaire, DNS, Kerberos et GPO
 
 ![Étape](https://img.shields.io/badge/%C3%89tape-1%20Construire-3aa0ff)
 ![AD DS](https://img.shields.io/badge/AD%20DS-DNS-1f5fa8)
@@ -6,7 +6,7 @@
 ![GPO](https://img.shields.io/badge/GPO-gpresult-2a9d8f)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 
-Construction du socle du laboratoire : un contrôleur de domaine, un annuaire peuplé par script, un poste Windows 11 joint au domaine, puis observation du fonctionnement de Kerberos et des GPO. Une **panne DNS** est provoquée et diagnostiquée en fin de TP.
+Construction du socle du laboratoire : un contrôleur de domaine, un annuaire peuplé par script, un poste Windows 11 joint au domaine, puis observation du fonctionnement de Kerberos et des GPO. Une **panne DNS** est provoquée et diagnostiquée en fin de l'ètape.
 
 [← Retour à la vue d'ensemble](../README.md)
 
